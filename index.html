@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Chinese Grammar for Foreign Learners 1</title>
+<link rel="stylesheet" href="fa/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav aria-label="Chapters">
+<h1><span lang="zh">汉语阶梯语法与练习</span>A Chinese Grammar for Foreign Learners 1</h1>
+<div id="chapters"></div>
+</nav>
+<main>
+<div id="bar">
+<button id="prev" aria-label="Previous page" title="Previous page"><i class="fa-solid fa-chevron-left" aria-hidden="true"></i></button>
+<label>Page <input id="num" type="number" min="1" max="235"> of 235</label>
+<button id="next" aria-label="Next page" title="Next page"><i class="fa-solid fa-chevron-right" aria-hidden="true"></i></button>
+<label title="Zoom"><i class="fa-solid fa-magnifying-glass-minus" aria-hidden="true"></i> <input id="zoom" type="range" min="50" max="200" value="100" aria-label="Zoom"> <i class="fa-solid fa-magnifying-glass-plus" aria-hidden="true"></i></label>
+</div>
+<h2 id="now" aria-live="polite"></h2>
+<div id="view"><img id="page" alt=""></div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
